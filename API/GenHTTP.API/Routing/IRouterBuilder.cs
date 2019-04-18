@@ -6,7 +6,7 @@ using System.Text;
 using GenHTTP.Api.Routing;
 using GenHTTP.Api.Infrastructure;
 
-namespace GenHTTP.Api.Modules
+namespace GenHTTP.Api.Routing
 {
     
     /// <summary>
