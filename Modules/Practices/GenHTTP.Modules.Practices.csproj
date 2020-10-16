@@ -42,6 +42,7 @@
     
     <ProjectReference Include="..\Compression\GenHTTP.Modules.Compression.csproj" />
     <ProjectReference Include="..\Security\GenHTTP.Modules.Security.csproj" />
+    <ProjectReference Include="..\ClientCaching\GenHTTP.Modules.ClientCaching.csproj" />
 
     <PackageReference Include="Microsoft.SourceLink.GitHub" Version="1.0.0">
       <PrivateAssets>all</PrivateAssets>
